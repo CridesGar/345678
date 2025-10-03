@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+    <link rel="stylesheet" href="suus.css">
+</head>
+<body>
+
+  <!-- Шапка сайта -->
+  <header>
+    <div class="logo"> <!-- НОВОЕ: Контейнер для логотипа -->
+      <img src="logo.png" alt="Логотип Книжного Мира"> <!-- НОВОЕ: Картинка логотипа -->
+  </div>
+      <div class="container">
+       
+          <h1>КНИГА В МЕШКЕ</h1>
+          <nav>
+              <ul>
+                  <li class="dropdown">
+                      <a href="#" class="dropbtn">Каталог</a>
+                      <div class="dropdown-content">
+                          <a href="#">Художественная литература</a>
+                          <a href="#">Научная литература</a>
+                          <a href="#">Детективы</a>
+                          <a href="#">Фантастика</a>
+                          <a href="#">Бизнес-литература</a>
+                      </div>
+                  </li>
+                  <li><a href="#">Авторы</a></li>
+                  <li><a href="#">Жанры</a></li>
+                  <li><a href="#">О нас</a></li>
+                  <li><a href="#">Контакты</a></li>
+              </ul>
+          </nav>
+      </div>
+  </header>
+
+  <div class="container">
+      <h1>Регистрация</h1>
+      <form id="registration-form">
+
+          <div class="form-group">
+              <label for="name">Имя:</label>
+              <input type="text" id="name" name="name" placeholder="Ваше имя" required>
+          </div>
+
+          <div class="form-group">
+              <label for="email">Email:</label>
+              <input type="email" id="email" name="email" placeholder="Ваш email" required>
+          </div>
+
+          <div class="form-group">
+              <label for="password">Пароль:</label>
+              <input type="password" id="password" name="password" placeholder="Придумайте пароль" required minlength="5" maxlength="15">
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Телефон:</label>
+            <input  class="oi" type="tel" id="phone" name="phone" placeholder="+7-123-456-78-90" pattern="\+7\d{3}\d{3}\d{2}\d{2}" required>
+        </div>
+
+          <div class="form-group">
+            <label for="address">Какой тип оплаты предпочитаете:</label>
+            <select class="oi" name="оплата">
+              <option vaule="картой на пункте выдачи">физической картой</option>
+              <option vaule="онлайн">онлайн</option>
+              <option vaule="наличными на пкнуте выдачи"> наличными</option>
+          </select>
+        </div>
+
+          <div class="form-group">
+              <label>Любимые жанры:</label>
+              <div class="checkbox-group">
+                  <label><input type="checkbox" name="genre" value="fantasy"> Фэнтези</label>
+                  <label><input type="checkbox" name="genre" value="scifi"> Научная фантастика</label>
+                  <label><input type="checkbox" name="genre" value="detective"> Детектив</label>
+                  <label><input type="checkbox" name="genre" value="romance"> Романтика</label>
+                  <label><input type="checkbox" name="genre" value="historical"> Историческая проза</label>
+              </div>
+          </div>
+
+          <button type="submit">Зарегистрироваться</button>
+      </form>
+  </div>
+  <footer class="footer">
+    <div class="container">
+        <nav class="footer__nav">
+            <ul>
+                <li><a href="company.html">О компании</a></li>
+                <li><a href="contacts.html">Контакты</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="random-book.html">Случайная книга</a></li>
+                <li><a href="emotion-book.html">Книга-эмоция</a></li>
+                <li><a href="new-arrivals.html">Новинки</a></li>
+            </ul>
+        </nav>
+        <p class="footer__copyright">&copy; 2025 Книга в мешке</p>
+    </div>
+</footer>
+</body>
+</html>

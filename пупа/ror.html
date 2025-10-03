@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Книжный Магазин (Минимализм)</title>
+  <link rel="stylesheet" href="rrr.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header>
+    <div class="logo"> <!-- НОВОЕ: Контейнер для логотипа -->
+      <img src="logo.png" alt="Логотип Книжного Мира"> <!-- НОВОЕ: Картинка логотипа -->
+  </div>
+      <div class="container">
+       
+          <h1>КНИГА В МЕШКЕ</h1>
+          <nav>
+              <ul>
+                  <li class="dropdown">
+                      <a href="#" class="dropbtn">Каталог</a>
+                      <div class="dropdown-content">
+                          <a href="#">Художественная литература</a>
+                          <a href="#">Научная литература</a>
+                          <a href="#">Детективы</a>
+                          <a href="#">Фантастика</a>
+                          <a href="#">Бизнес-литература</a>
+                      </div>
+                  </li>
+                  <li><a href="#">Авторы</a></li>
+                  <li><a href="#">Жанры</a></li>
+                  <li><a href="#">О нас</a></li>
+                  <li><a href="#">Контакты</a></li>
+              </ul>
+          </nav>
+      </div>
+  </header>
+
+  <main>
+      <section class="new-arrivals">
+          <div class="container">
+              <h3>Новинки</h3>
+              <div class="new-books">
+                  <div class="new-books-frame"> <!-- Общая рамка -->
+                      <div class="book">
+                          <div class="book-frame book-frame-1"> <!-- Рамка для обложки -->
+                              <img src="опа опа опа.jpg" alt="Книга 1">
+                          </div>
+                      </div>
+                      <div class="book">
+                          <div class="book-frame book-frame-2"> <!-- Рамка для обложки -->
+                              <img src="ну допустим.jpg" alt="Книга 2">
+                          </div>
+                      </div>
+                      <div class="book">
+                          <div class="book-frame book-frame-3"> <!-- Рамка для обложки -->
+                              <img src="Ирина.jfif" alt="Книга 3">
+                          </div>
+                      </div>
+                  </div>
+              </div>
+          </div>
+      </section>
+
+      <section class="popular">
+          <div class="container">
+              <h3>Самые популярные</h3>
+              <div class="popular-books">
+                  <div class="book">
+                      <img src="птицеед.jfif" alt="Популярная книга 1">
+                      <h4>ПТИЦЕЕД</h4>
+                      <p>Алексей Пехов</p>
+                  </div>
+                  <div class="book">
+                      <img src="страж.jfif" alt="Популярная книга 2">
+                      <h4>СТРАЖ</h4>
+                      <p>Алексей Пехов</p>
+                  </div>
+                  <div class="book">
+                      <img src="любимка.jfif" alt="Популярная книга 3">
+                      <h4>ВИАШЕРОН</h4>
+                      <p>Евгений Астахов</p>
+                  </div>
+              </div>
+          </div>
+      </section>
+  </main>
+
+  <footer>
+      <div class="container">
+          <p>&copy; 2023 Книжный Мир. Все права защищены.</p>
+      </div>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
